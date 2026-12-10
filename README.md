@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg) ![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/Tienne0809/mst-blitz-entry/rank.svg) ![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/Tienne0809/mst-blitz-entry/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+
 # Minimum spanning tree, fastest solver
 
 Reads the only file in `/input/` (`<id>.in`: `n m`, then `m` lines
